@@ -1,0 +1,4 @@
+interface:
+  display_name: "RN Quality: Unit Testing"
+  short_description: "Test RN components and hooks with Jest"
+  default_prompt: "Use $rn-quality-unit-testing to set up and write Jest + React Native Testing Library tests."

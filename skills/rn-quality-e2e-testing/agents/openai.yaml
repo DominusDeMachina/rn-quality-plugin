@@ -1,0 +1,4 @@
+interface:
+  display_name: "RN Quality: E2E Testing"
+  short_description: "E2E test RN apps with Maestro or Detox"
+  default_prompt: "Use $rn-quality-e2e-testing to author and stabilize Maestro or Detox end-to-end tests."

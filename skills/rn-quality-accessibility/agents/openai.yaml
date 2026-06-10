@@ -1,0 +1,4 @@
+interface:
+  display_name: "RN Quality: Accessibility"
+  short_description: "Make React Native apps accessible"
+  default_prompt: "Use $rn-quality-accessibility to audit and fix screen reader, font scaling, and touch target accessibility."

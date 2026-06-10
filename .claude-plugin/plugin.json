@@ -1,0 +1,18 @@
+{
+  "name": "rn-quality",
+  "version": "0.1.0",
+  "description": "React Native quality toolkit: 8 skills covering unit and E2E testing, accessibility, security hardening, error handling and crash reporting, OTA updates, and deep linking.",
+  "author": {
+    "name": "Gennadiy Furduy",
+    "email": "Gfurduy@labforty.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "react-native",
+    "testing",
+    "accessibility",
+    "security",
+    "mobile"
+  ],
+  "hooks": "./hooks/hooks.json"
+}

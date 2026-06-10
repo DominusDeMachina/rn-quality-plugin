@@ -1,0 +1,48 @@
+{
+  "name": "rn-quality-plugin",
+  "version": "0.1.0",
+  "description": "React Native quality toolkit for Codex, Claude Code, and Gemini CLI: testing, accessibility, security, error handling, OTA updates, and deep linking.",
+  "author": {
+    "name": "Gennadiy Furduy",
+    "email": "Gfurduy@labforty.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "react-native",
+    "testing",
+    "accessibility",
+    "security",
+    "codex",
+    "claude-code",
+    "gemini-cli"
+  ],
+  "bin": {
+    "rn-quality-plugin": "./bin/rn-quality-plugin.js"
+  },
+  "scripts": {
+    "build": "node scripts/build-gemini-extension.js",
+    "check": "node scripts/check-package.js",
+    "prepack": "npm run build && npm run check"
+  },
+  "files": [
+    ".codex-plugin/",
+    ".claude-plugin/",
+    "bin/",
+    "CLAUDE_README.md",
+    "CODEX_README.md",
+    "docs/",
+    "GEMINI_README.md",
+    "gemini-extension/",
+    "hooks/",
+    "marketplaces/",
+    "scripts/",
+    "skills/",
+    "INSTALL.md",
+    "LICENSE",
+    "POWER.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

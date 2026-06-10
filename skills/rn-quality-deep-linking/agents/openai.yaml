@@ -1,0 +1,4 @@
+interface:
+  display_name: "RN Quality: Deep Linking"
+  short_description: "Wire and verify React Native deep links"
+  default_prompt: "Use $rn-quality-deep-linking to implement and verify deep links, universal links, and app links."

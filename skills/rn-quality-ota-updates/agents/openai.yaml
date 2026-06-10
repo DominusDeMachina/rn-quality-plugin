@@ -1,0 +1,4 @@
+interface:
+  display_name: "RN Quality: OTA Updates"
+  short_description: "Ship safe over-the-air JS updates"
+  default_prompt: "Use $rn-quality-ota-updates to set up and verify safe over-the-air JS updates."

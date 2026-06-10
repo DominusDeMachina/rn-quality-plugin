@@ -1,0 +1,4 @@
+interface:
+  display_name: "RN Quality: Full App Review"
+  short_description: "Audit React Native app quality end-to-end"
+  default_prompt: "Use $rn-quality-full-app-review to run a full production-readiness quality audit of this React Native app."

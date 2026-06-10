@@ -1,0 +1,37 @@
+{
+  "name": "rn-quality",
+  "version": "0.1.0",
+  "description": "React Native quality toolkit: 8 Codex skills covering unit and E2E testing, accessibility, security hardening, error handling and crash reporting, OTA updates, and deep linking.",
+  "author": {
+    "name": "Gennadiy Furduy",
+    "email": "Gfurduy@labforty.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "react-native",
+    "testing",
+    "accessibility",
+    "security",
+    "mobile"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "RN Quality",
+    "shortDescription": "React Native quality audit toolkit",
+    "longDescription": "RN Quality bundles Codex skills for auditing and improving React Native app quality across unit and E2E testing, accessibility, security hardening, error handling and crash reporting, OTA update delivery, and deep linking.",
+    "developerName": "Gennadiy Furduy",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $rn-quality-full-app-review to review my React Native app.",
+      "Use $rn-quality-unit-testing to set up Jest and React Native Testing Library.",
+      "Use $rn-quality-e2e-testing to add Maestro or Detox flows.",
+      "Use $rn-quality-accessibility to audit screen reader support.",
+      "Use $rn-quality-security to harden token storage and TLS."
+    ],
+    "brandColor": "#7C3AED"
+  }
+}

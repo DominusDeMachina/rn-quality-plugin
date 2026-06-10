@@ -1,0 +1,4 @@
+interface:
+  display_name: "RN Quality: Security"
+  short_description: "Harden React Native app security"
+  default_prompt: "Use $rn-quality-security to audit and harden this React Native app's security."

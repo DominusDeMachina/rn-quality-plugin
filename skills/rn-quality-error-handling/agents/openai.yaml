@@ -1,0 +1,4 @@
+interface:
+  display_name: "RN Quality: Error Handling"
+  short_description: "Add crash reporting and error boundaries"
+  default_prompt: "Use $rn-quality-error-handling to set up layered error boundaries, crash reporting, and graceful failure UI."
