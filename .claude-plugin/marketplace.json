@@ -1,0 +1,19 @@
+{
+  "name": "rn-quality-local",
+  "owner": {
+    "name": "Gennadiy Furduy",
+    "email": "Gfurduy@labforty.com"
+  },
+  "metadata": {
+    "description": "Local marketplace for installing the RN Quality plugin directly from this repo checkout."
+  },
+  "plugins": [
+    {
+      "name": "rn-quality",
+      "source": "./",
+      "description": "React Native quality toolkit: 8 skills covering unit and E2E testing, accessibility, security hardening, error handling and crash reporting, OTA updates, and deep linking.",
+      "version": "0.1.0",
+      "category": "Developer Tools"
+    }
+  ]
+}

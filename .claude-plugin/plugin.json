@@ -13,6 +13,5 @@
     "accessibility",
     "security",
     "mobile"
-  ],
-  "hooks": "./hooks/hooks.json"
+  ]
 }

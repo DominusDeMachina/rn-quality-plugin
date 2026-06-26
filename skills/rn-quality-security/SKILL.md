@@ -1,6 +1,6 @@
 ---
 name: rn-quality-security
-description: Use when hardening a React Native app's security posture — secrets leaking into the JS bundle, `.env`/`react-native-config` misuse, token storage in AsyncStorage or MMKV, `react-native-keychain`, `expo-secure-store`, certificate pinning, `react-native-ssl-pinning`, ATS, `cleartextTrafficPermitted`, WebView `injectedJavaScript`/`originWhitelist`, npm audit findings, jailbreak/root detection, or OWASP MASVS compliance. Applies a defensive, MASVS-aligned hardening checklist for an app you own: secrets server-side, credentials in Keychain/Keystore, strict TLS, hardened WebViews, validated inputs, and honest limits on client-side controls.
+description: "Use when hardening a React Native app's security posture — secrets leaking into the JS bundle, `.env`/`react-native-config` misuse, token storage in AsyncStorage or MMKV, `react-native-keychain`, `expo-secure-store`, certificate pinning, `react-native-ssl-pinning`, ATS, `cleartextTrafficPermitted`, WebView `injectedJavaScript`/`originWhitelist`, npm audit findings, jailbreak/root detection, or OWASP MASVS compliance. Applies a defensive, MASVS-aligned hardening checklist for an app you own: secrets server-side, credentials in Keychain/Keystore, strict TLS, hardened WebViews, validated inputs, and honest limits on client-side controls."
 ---
 
 # React Native Security Hardening
